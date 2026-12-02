@@ -13,13 +13,13 @@ I am also a co-inventor of two published Indian patent applications in intellige
 
 ## Featured Work
 
-- **[Builder's AI]** — An end-to-end multi-agent RAG platform for real estate professionals, enabling regulatory search, document question answering, news analysis and automated property intelligence reports. Built using LangGraph, FastAPI, React, PostgreSQL and hybrid retrieval with FAISS and ChromaDB.
+- **[Builder's AI]** - An end-to-end multi-agent RAG platform for real estate professionals, enabling regulatory search, document question answering, news analysis and automated property intelligence reports. Built using LangGraph, FastAPI, React, PostgreSQL and hybrid retrieval with FAISS and ChromaDB.
 
-- **Reconiva — Intelligent Document Processing** — An enterprise-grade, multimodal AI pipeline for Accounts Payable automation, integrating Document Bundle Intelligence (DBI), VLM-based structured extraction, multilingual document processing, model-agnostic LLM gateways, financial guardrails and inference optimisation.
+- **Reconiva - Intelligent Document Processing** - An enterprise-grade, multimodal AI pipeline for Accounts Payable automation, integrating Document Bundle Intelligence (DBI), VLM-based structured extraction, multilingual document processing, model-agnostic LLM gateways, financial guardrails and inference optimisation.
 
-- **YOLOR — Model Optimisation** — Researched and optimised the YOLOR object detection architecture using a private drone imagery dataset at Ahmedabad University, exploring model performance, detection capabilities and architectural improvements for aerial imagery.
+- **YOLOR - Model Optimisation** - Researched and optimised the YOLOR object detection architecture using a private drone imagery dataset at Ahmedabad University, exploring model performance, detection capabilities and architectural improvements for aerial imagery.
 
-- **AI-Powered Pothole Detection** — A computer vision solution designed for government and municipal road infrastructure monitoring. Combines YOLOv8 and MiDaS for pothole detection, relative depth estimation and severity assessment, achieving an mAP@50 of 87.7% without requiring additional hardware sensors.
+- **AI-Powered Pothole Detection** - A computer vision solution designed for government and municipal road infrastructure monitoring. Combines YOLOv8 and MiDaS for pothole detection, relative depth estimation and severity assessment, achieving an mAP@50 of 87.7% without requiring additional hardware sensors.
 
 
 ## Research & Patents
