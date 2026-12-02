@@ -1,87 +1,70 @@
-<h1 align="left">Hey 👋 What's up developer?</h1>
 
+# Hetav Shah
 
-###
+I build intelligent AI systems, optimise multimodal pipelines and develop technology that solves real-world problems.
 
-<h6 align="left">My name is Hetav and I'm a CS student from Ahmedabad University.</h6>
+## About
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Developer;LangGraph+Engineer;AI+Agent+Builder;Automation+Developer;Python+Backend+Engineer&center=true&width=550&height=45">
-</p>
+I'm a Computer Science and Engineering graduate from Ahmedabad University, currently working at **Reconiva**, where I develop enterprise AI systems using Large Language Models (LLMs) and Vision-Language Models (VLMs).
 
----
-###
+Previously, I worked as a Junior AI Developer at iPath Infotech and a Backend Engineer Intern at Sensegood Instruments.
 
-<h2 align="left">About me</h2>
+My interests lie in Artificial Intelligence, Machine Learning, Computer Vision, Generative AI and scalable AI infrastructure. I am also a co-inventor of two published Indian patent applications in intelligent hand rehabilitation and soft robotics.
 
-###
+## Featured Work
 
-<p align="left">● Creating bugs since my first "Hello world".<br>● I'm currently learning about the new AI agents popping up every day - the goal is to automate enough work that I can finally pretend I'm just supervising.<br>● My goal is to build cool solution to a real life problem.<br>● Fun fact about me is that when I'm not coding, I'm either surfing Reddit or watching gaming videos on Yt.</p>
+- **[Builder's AI](https://buildersai-three.vercel.app)** — An end-to-end multi-agent RAG platform for real estate professionals, enabling regulatory search, document question answering, news analysis and automated property intelligence reports. Built using LangGraph, FastAPI, React, PostgreSQL and hybrid retrieval with FAISS and ChromaDB.
 
-###
+- **Reconiva — Intelligent Document Processing** — An enterprise-grade, multimodal AI pipeline for Accounts Payable automation, integrating Document Bundle Intelligence (DBI), VLM-based structured extraction, multilingual document processing, model-agnostic LLM gateways, financial guardrails and inference optimisation.
 
----
+- **YOLOR — Model Optimisation** — Researched and optimised the YOLOR object detection architecture using a private drone imagery dataset at Ahmedabad University, exploring model performance, detection capabilities and architectural improvements for aerial imagery.
 
-## 🧠 AI / ML Stack
+- **AI-Powered Pothole Detection** — A computer vision solution designed for government and municipal road infrastructure monitoring. Combines YOLOv8 and MiDaS for pothole detection, relative depth estimation and severity assessment, achieving an mAP@50 of 87.7% without requiring additional hardware sensors.
 
-<p>
+- **Intelligent Hand Rehabilitation System** — A multimodal rehabilitation system combining computer vision, soft robotics, sensor-based tracking, joint-angle computation and adaptive feedback. The research resulted in two published Indian patent applications.
 
-<img src="https://skillicons.dev/icons?i=python" height="45"/>
+## Research & Patents
 
-<img src="https://cdn.simpleicons.org/langchain" height="45"/>
-<img src="https://cdn.simpleicons.org/huggingface" height="45"/>
-<img src="https://cdn.simpleicons.org/opencv" height="45"/>
+Co-inventor of two published Indian patent applications through research conducted at Ahmedabad University under Prof. Sanket S. Patel.
 
-<img src="https://img.shields.io/badge/LangGraph-black?style=flat-square"/>
-<img src="https://img.shields.io/badge/FAISS-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/ChromaDB-purple?style=flat-square"/>
-<img src="https://img.shields.io/badge/Groq-black?style=flat-square"/>
-<img src="https://img.shields.io/badge/MediaPipe-orange?style=flat-square"/>
+| Patent | Application Number | Publication Date |
+|---|---|---|
+| Hand Exoskeleton Device | 202621093855 A | 18 September 2026 |
+| Hand Rehabilitation System and Method | 202621093856 A | 25 September 2026 |
 
-</p>
+Research interests include computer vision, intelligent systems, multimodal AI, human-machine interaction and applied machine learning.
 
----
+## Technical Stack
 
-## ⚙️ Backend Development
+| Domain | Technologies & Skills |
+|---|---|
+| **Programming Languages** | Python, JavaScript, SQL |
+| **AI & Machine Learning** | Machine Learning, Deep Learning, Transformers, PyTorch |
+| **Computer Vision** | OpenCV, MediaPipe, YOLO, YOLOR, MiDaS |
+| **Generative AI & LLMs** | LLMs, VLMs, RAG, LangChain, LangGraph, Multi-Agent Systems, OpenAI, Gemini, Prompt Engineering |
+| **AI Engineering & Optimisation** | LLM Gateway, AI Guardrails, Prompt Caching, Token Optimisation, Model Benchmarking, Parallel Processing |
+| **Information Retrieval** | Semantic Embeddings, Hybrid Retrieval, BM25, Vector Search |
+| **Data Analysis & Visualisation** | NumPy, Pandas, Matplotlib |
+| **Backend & APIs** | FastAPI, Flask, REST APIs, Asynchronous Programming |
+| **Databases & Storage** | PostgreSQL, Pinecone, FAISS, ChromaDB, Supabase, AWS S3, MinIO |
+| **Cloud & DevOps** | Docker, Nginx, Git, XCP-ng |
+| **Embedded Systems & IoT** | Arduino, Raspberry Pi, ATmega32, Sensor Interfacing, Signal Processing |
 
-<p>
+## Certifications
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask" height="45"/>
+- **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** — October 2025
+- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — August 2025
 
-<img src="https://skillicons.dev/icons?i=postgres,docker" height="45"/>
+## Teaching Experience
 
-<img src="https://cdn.simpleicons.org/supabase" height="45"/>
+Teaching Assistant at Ahmedabad University, selected based on academic merit and faculty recommendation.
 
-</p>
+- **Embedded Systems** — Mentored third-year undergraduate students in microcontroller programming, peripheral interfacing and hardware debugging.
+- **Sensors, Instruments & Experimentation** — Mentored second-year undergraduate students in sensor interfacing, data acquisition, signal processing and experimental techniques.
 
----
+## Achievements & Leadership
 
-## 🎨 Frontend Development
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=react,javascript" height="45"/>
-
-</p>
-
----
-
-## ☁️ DevOps & Infrastructure
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker" height="45"/>
-<!-- <img src="https://cdn.simpleicons.org/vercel" height="45"/>
-<img src="https://cdn.simpleicons.org/render" height="45"/> -->
-
-</p>
-
----
-
-###
-
-<div align="center">
-  <img height="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOG80bWY1d245am90NjRwajZrcXZrM3FmZHA4OGw0bG9yaDllbmlvNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pY8jLmZw0ElqvVeRH4/giphy.gif"  />
-</div>
-
-###
+- Top 10 out of approximately 600 teams at Ingenious Hackathon 6.0.
+- Co-founded the Robotics Club at Ahmedabad University, growing the community to 300+ members.
+- Led Ingenium 2024, securing ₹4 lakh+ in corporate sponsorships from 10+ brands.
+- Recognised among the top 1% of students in the Class XII Gujarat State Board examinations.
