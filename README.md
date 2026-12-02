@@ -28,8 +28,8 @@ Co-inventor of two published Indian patent applications through research conduct
 
 | Patent | Application Number | Publication Date |
 |---|---|---|
-| Hand Exoskeleton Device | 202621093855 A | 18 September 2026 |
 | Hand Rehabilitation System and Method | 202621093856 A | 25 September 2026 |
+| Hand Exoskeleton Device | 202621093855 A | 18 September 2026 |
 
 Research interests include computer vision, intelligent systems, multimodal AI, human-machine interaction and applied machine learning.
 
