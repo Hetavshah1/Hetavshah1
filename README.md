@@ -9,7 +9,7 @@ I'm a Computer Science and Engineering graduate from Ahmedabad University, curre
 
 Previously, I worked as a Junior AI Developer at iPath Infotech and a Backend Engineer Intern at Sensegood Instruments.
 
-My interests lie in Artificial Intelligence, Machine Learning, Computer Vision, Generative AI and scalable AI infrastructure. I am also a co-inventor of two published Indian patent applications in intelligent hand rehabilitation and soft robotics.
+I am also a co-inventor of two published Indian patent applications in intelligent hand rehabilitation and soft robotics.
 
 ## Featured Work
 
