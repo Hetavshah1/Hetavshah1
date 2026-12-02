@@ -50,21 +50,3 @@ Research interests include computer vision, intelligent systems, multimodal AI, 
 | **Cloud & DevOps** | Docker, Nginx, Git, XCP-ng |
 | **Embedded Systems & IoT** | Arduino, Raspberry Pi, ATmega32, Sensor Interfacing, Signal Processing |
 
-## Certifications
-
-- **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** — October 2025
-- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — August 2025
-
-## Teaching Experience
-
-Teaching Assistant at Ahmedabad University, selected based on academic merit and faculty recommendation.
-
-- **Embedded Systems** — Mentored third-year undergraduate students in microcontroller programming, peripheral interfacing and hardware debugging.
-- **Sensors, Instruments & Experimentation** — Mentored second-year undergraduate students in sensor interfacing, data acquisition, signal processing and experimental techniques.
-
-## Achievements & Leadership
-
-- Top 10 out of approximately 600 teams at Ingenious Hackathon 6.0.
-- Co-founded the Robotics Club at Ahmedabad University, growing the community to 300+ members.
-- Led Ingenium 2024, securing ₹4 lakh+ in corporate sponsorships from 10+ brands.
-- Recognised among the top 1% of students in the Class XII Gujarat State Board examinations.
