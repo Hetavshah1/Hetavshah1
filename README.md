@@ -13,7 +13,7 @@ I am also a co-inventor of two published Indian patent applications in intellige
 
 ## Featured Work
 
-- **[Builder's AI]** - An end-to-end multi-agent RAG platform for real estate professionals, enabling regulatory search, document question answering, news analysis and automated property intelligence reports. Built using LangGraph, FastAPI, React, PostgreSQL and hybrid retrieval with FAISS and ChromaDB.
+- **Builder's AI** - An end-to-end multi-agent RAG platform for real estate professionals, enabling regulatory search, document question answering, news analysis and automated property intelligence reports. Built using LangGraph, FastAPI, React, PostgreSQL and hybrid retrieval with FAISS and ChromaDB.
 
 - **Reconiva - Intelligent Document Processing** - An enterprise-grade, multimodal AI pipeline for Accounts Payable automation, integrating Document Bundle Intelligence (DBI), VLM-based structured extraction, multilingual document processing, model-agnostic LLM gateways, financial guardrails and inference optimisation.
 
